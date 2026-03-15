@@ -186,8 +186,8 @@ function App() {
             {[
 
               { name: "W.T.K Wanasinghe", role: "Software Technology", id: "ICT/21/939", image: "/kethaka.png" },
-              { name: "E.D.N. Jayamal", role: "Software Technology", id: "ICT/21/857", image: "/jayamal.jpg" },
-              { name: "H.M.D. Prasaditha", role: "Software Technology", id: "ICT/21/901", image: "/prasaditha.jpg" },
+              { name: "E.D.N. Jayamal", role: "Software Technology", id: "ICT/21/857", image: "/jayamal.jpeg" },
+              { name: "H.M.D. Prasaditha", role: "Software Technology", id: "ICT/21/901", image: "/prasaditha.jpeg" },
               { name: "Dr. Pulasthi Gunawardhana", role: "Supervisor", id: "Faculty of Technology", image: "/pulasthi.jpg" },
               { name: "Mr.Akalanka Panapitiya", role: "Co-Supervisor", id: "Faculty of Technology", image: "/akalanka.jpg" }
             ].map((member, idx) => (
