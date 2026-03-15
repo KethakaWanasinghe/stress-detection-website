@@ -62,15 +62,15 @@ function App() {
 
         <motion.div 
           initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }}
-          className="flex gap-4"
+          className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4 w-full px-4 sm:px-0"
         >
-          <a href="#methodology" className="px-8 py-3 bg-indigo-600 text-white font-medium rounded-lg shadow-lg shadow-indigo-200 hover:bg-indigo-700 transition-all hover:-translate-y-1">
+          <a href="#methodology" className="w-full sm:w-auto text-center px-8 py-3 bg-indigo-600 text-white font-medium rounded-lg shadow-lg shadow-indigo-200 hover:bg-indigo-700 transition-all hover:-translate-y-1">
             Explore Architecture
           </a>
-                    <a href="YOUR_GITHUB_LINK_HERE" target="_blank" rel="noreferrer" className="px-8 py-3 bg-slate-900 text-white font-medium rounded-lg shadow-lg hover:bg-slate-800 transition-all hover:-translate-y-1">
+          <a href="YOUR_GITHUB_LINK_HERE" target="_blank" rel="noreferrer" className="w-full sm:w-auto text-center px-8 py-3 bg-slate-900 text-white font-medium rounded-lg shadow-lg hover:bg-slate-800 transition-all hover:-translate-y-1">
             View GitHub Repo
           </a>
-          <a href="#demo" className="px-8 py-3 bg-white text-slate-700 font-medium rounded-lg border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-all hover:-translate-y-1">
+          <a href="#demo" className="w-full sm:w-auto text-center px-8 py-3 bg-white text-slate-700 font-medium rounded-lg border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-all hover:-translate-y-1">
             Watch App Demo
           </a>
         </motion.div>
@@ -172,7 +172,7 @@ function App() {
         </div>
       </section>
 
-      {/* MEET THE TEAM */}
+
       {/* MEET THE TEAM */}
       <section id="team" className="py-24 bg-slate-900 text-white">
         <div className="max-w-6xl mx-auto px-6">
@@ -181,19 +181,20 @@ function App() {
             <p className="text-slate-400 max-w-2xl mx-auto">University of Sri Jayewardenepura, Faculty of Technology.</p>
           </motion.div>
 
-          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer} className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
             
             {[
 
               { name: "W.T.K Wanasinghe", role: "Software Technology", id: "ICT/21/939", image: "/kethaka.png" },
               { name: "E.D.N. Jayamal", role: "Software Technology", id: "ICT/21/857", image: "/jayamal.jpg" },
               { name: "H.M.D. Prasaditha", role: "Software Technology", id: "ICT/21/901", image: "/prasaditha.jpg" },
-              { name: "Dr. Pulasthi Gunawardhana", role: "Supervisor", id: "Faculty of Technology", image: "/pulasthi.jpg" }
+              { name: "Dr. Pulasthi Gunawardhana", role: "Supervisor", id: "Faculty of Technology", image: "/pulasthi.jpg" },
+              { name: "Mr.Akalanka Panapitiya", role: "Co-Supervisor", id: "Faculty of Technology", image: "/akalanka.jpg" }
             ].map((member, idx) => (
               <motion.div key={idx} variants={fadeUp} className="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex flex-col items-center text-center">
                 
                 {/* UPDATED: This div now handles the image */}
-                <div className="w-50 h-50 bg-slate-700 rounded-full flex items-center justify-center mb-4 overflow-hidden border-2 border-slate-600">
+                <div className="w-40 h-40 bg-slate-700 rounded-full flex items-center justify-center mb-4 overflow-hidden border-2 border-slate-600">
                   {member.image ? (
                     <img 
                       src={member.image} 
