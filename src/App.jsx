@@ -216,7 +216,7 @@ function App() {
           </motion.div>
 
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl border-4 border-slate-800 bg-slate-900">
-             <img src="/app-screenshot.png" alt="StressWatch Dashboard" className="w-full h-auto opacity-95 hover:opacity-100 transition-opacity" />
+             <img src="/app-screenshot.webp" alt="StressWatch Dashboard" className="w-full h-auto opacity-95 hover:opacity-100 transition-opacity" />
           </motion.div>
         </div>
       </section>
