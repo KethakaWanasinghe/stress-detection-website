@@ -69,8 +69,8 @@ function App() {
           <a href="https://github.com/KethakaWanasinghe/Research_G45" target="_blank" rel="noreferrer" className="w-full sm:w-auto text-center px-8 py-3 bg-slate-900 text-white font-medium rounded-lg shadow-lg hover:bg-slate-800 transition-all hover:-translate-y-1">
             View GitHub Repo
           </a>
-          <a href="#demo" className="w-full sm:w-auto text-center px-8 py-3 bg-white text-slate-700 font-medium rounded-lg border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-all hover:-translate-y-1">
-            View App Interface
+          <a href="https://research-g45.vercel.app/" target="_blank" rel="noreferrer" className="w-full sm:w-auto text-center px-8 py-3 bg-white text-slate-700 font-medium rounded-lg border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-all hover:-translate-y-1">
+            View App
           </a>
         </motion.div>
       </section>
@@ -161,13 +161,6 @@ function App() {
             ))}
           </div>
 
-          {/* Architecture Diagram */}
-          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="mt-16 max-w-4xl mx-auto bg-slate-50 p-8 rounded-3xl border border-slate-200 shadow-sm">
-            <h3 className="text-2xl font-bold mb-6 text-center">Full-Stack Cloud Architecture</h3>
-            <div className="w-full rounded-xl overflow-hidden flex items-center justify-center bg-white p-4 border border-slate-100">
-              <img src="/system-architecture.png" alt="System Architecture" className="max-w-full h-auto rounded-lg shadow-sm" />
-            </div>
-          </motion.div>
         </div>
       </section>
 
@@ -179,7 +172,20 @@ function App() {
             <p className="text-slate-500 max-w-2xl mx-auto">Empirical validation of our ultra-short-term Random Forest model and Explainable AI feature importance.</p>
           </motion.div>
 
+            {/* <div className="grid grid-cols-1 md:grid-cols-2 gap-8"></div> */}
+              {/* Architecture Diagram */}
+              <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="mt-16 max-w-4xl mx-auto bg-slate-50 p-8 rounded-3xl border border-slate-200 shadow-sm">
+                <h3 className="text-2xl font-bold mb-6 text-center">System Architecture</h3>
+                <div className="w-full rounded-xl overflow-hidden flex items-center justify-center bg-white p-4 border border-slate-100">
+                  <img src="/system-architecture.png" alt="System Architecture" className="max-w-full h-auto rounded-lg shadow-sm" />
+                </div>
+              </motion.div>
+            <br />  
+          
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+
             {/* Optimization Curve */}
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="bg-white rounded-3xl p-6 border border-slate-200 hover:shadow-lg transition-shadow">
               <h3 className="text-xl font-bold mb-4 text-center">Time Window Optimization</h3>
